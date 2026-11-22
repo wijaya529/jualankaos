@@ -62,7 +62,7 @@ textarea{min-height:110px;resize:vertical}
 <div id="bar"><button>✎ Edit halaman</button></div>
 <div id="toast"></div>
 <script>
-const $=s=>document.querySelector(s),K='lp-v3';
+const $=s=>document.querySelector(s),K='lp-v4';
 let edit=false,q={},rs=false;
 const T=(x,k)=>({t:'tx',k,x}),I=l=>({t:'img',src:'',l});
 /* =====================================================================
@@ -83,7 +83,7 @@ const GAMBAR=[
 const G=(n,l)=>({t:'img',src:GAMBAR[n-1]||'',l:'GAMBAR '+n+' DI SINI - '+l});
 
 const DEF={o:{wa:'6289682026605' /* NOMOR WHATSAPP DI SINI (awali 62) */,l1:'HARGA NORMAL',n:'Rp 199.000',l2:'PROMO HANYA HARI INI JADI',p:'Rp 135.000',sold:1200,left:21,
-v:['HITAM / M / LENGAN PENDEK','HITAM / M / LENGAN PANJANG','HITAM / L / LENGAN PENDEK','HITAM / L / LENGAN PANJANG','PUTIH / M / LENGAN PENDEK','PUTIH / M / LENGAN PANJANG','PUTIH / L / LENGAN PENDEK','PUTIH / L / LENGAN PANJANG']},
+v:['HITAM / M / LENGAN PENDEK','HITAM / M / LENGAN PANJANG','HITAM / L / LENGAN PENDEK','HITAM / L / LENGAN PANJANG','HITAM / XL / LENGAN PENDEK','HITAM / XL / LENGAN PANJANG','HITAM / XXL / LENGAN PENDEK','HITAM / XXL / LENGAN PANJANG','PUTIH / M / LENGAN PENDEK','PUTIH / M / LENGAN PANJANG','PUTIH / L / LENGAN PENDEK','PUTIH / L / LENGAN PANJANG','PUTIH / XL / LENGAN PENDEK','PUTIH / XL / LENGAN PANJANG','PUTIH / XXL / LENGAN PENDEK','PUTIH / XXL / LENGAN PANJANG']},
 b:[G(1,'Banner atas'),T('KAOS KSATRIA','h1') /* JUDUL PRODUK DI SINI */,T('4,9 ★★★★★ 1,2RB, Penilaian 3RB+ Terjual','r'),
 {t:'bd',a:'Jaminan Kepuasan',c:'Kualitas Terbaik'},G(2,'Foto produk 1'),G(3,'Foto produk 2'),
 T('KAOS KESATRIA – JANGAN MENGHINA, JANGAN MAU DIINJAK','h3'),T('Bukan sekedar kaos, Tetapi simbol harga diri, keberanian, dan prinsip kehidupan dengan desain kesatria yang gagah dan berkarakter.','p'),
