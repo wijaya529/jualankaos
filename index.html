@@ -132,6 +132,7 @@ function render(){const m=$('#main'),y=scrollY;m.innerHTML='';document.body.clas
 function add(b){D.b.splice(D.b.length-1,0,b);save();render();toast('Blok ditambahkan sebelum form pemesanan')}
 function bar(){const B=$('#bar');B.innerHTML='';
  const btn=(l,f,c)=>{const b=mk('button',c,l);b.onclick=f;B.append(b)};
+B.style.display=(!edit&&location.hash!=='#edit')?'none':'';
  if(!edit){btn('✎ Edit halaman',()=>{edit=true;render()});return}
  btn('+ Gambar',()=>add(I('Gambar baru')));btn('+ Judul',()=>add(T('Judul baru','h2')));btn('+ Teks',()=>add(T('Tulis teks di sini.','p')));
  btn('+ Daftar',()=>add(T('<li>Poin pertama</li><li>Poin kedua</li>','ul')));btn('+ Kutipan',()=>add(T('“Kutipan baru”','q')));
