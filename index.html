@@ -139,6 +139,7 @@ function order(){
  bt.onclick=()=>{const it=o.v.map((v,j)=>q[j]?'- '+v+' x'+q[j]:'').filter(Boolean);
   if(!it.length)return toast('Pilih minimal 1 varian dulu');
   if(!nm.value.trim()||!hp.value.trim()||!ad.value.trim())return toast('Lengkapi data penerima dulu');
+ try{fbq('track','Lead')}catch(e){}                
   const a=document.createElement('a');a.href='https://wa.me/'+String(o.wa).replace(/\D/g,'')+'?text='+encodeURIComponent('Halo, saya mau pesan:\n'+it.join('\n')+'\n\nNama: '+nm.value+'\nWhatsApp: '+hp.value+'\nAlamat: '+ad.value);a.target='_blank';a.rel='noopener';a.click()};
  w.append(nm,hp,ad,bt);return w}
 function tot(){const t=document.querySelector('.tot');if(!t)return;const n=Object.values(q).reduce((a,b)=>a+b,0);t.textContent=n?'Total '+n+' pcs: '+idr(n*num(D.o.p)):''}
