@@ -133,7 +133,7 @@ function order(){
   r.append(l,c);w.append(r)});
  if(edit){const a=mk('button','add','+ Tambah varian');a.onclick=()=>{o.v.push('VARIAN BARU');save();render()};w.append(a)}
  w.append(mk('div','tot'));
- w.append(mk('div','sec','Data Penerima:'));
+ w.append(mk('div','sec','Mohon lengkapi data penerima untuk memastikan pesanan sampai dengan aman:'));
  const nm=mk('input'),hp=mk('input'),ad=mk('textarea'),bt=mk('button','buy','Beli Sekarang 🛒');
  nm.placeholder='Nama Anda *';hp.placeholder='No. WhatsApp Anda *';hp.type='tel';ad.placeholder='Alamat lengkap (RT/RW, desa, kelurahan, jalan, nomor rumah, patokan) *';
  bt.onclick=()=>{const it=o.v.map((v,j)=>q[j]?'- '+v+' x'+q[j]:'').filter(Boolean);
